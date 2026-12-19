@@ -43,3 +43,4 @@ fieldset{border:0;padding:0;margin:0 0 18px}legend{font-weight:700;margin-bottom
 .meta span{display:inline-block;white-space:pre}
 .checklist{list-style:square}.checklist li{margin-bottom:12px}
 .choices input{margin:0 8px 0 0}.choices input:focus-visible{outline:0}.choices label:has(input:focus-visible){outline:3px solid #b45c31;outline-offset:2px}
+.disclaimer{max-width:72ch;margin-left:auto;margin-right:auto}
